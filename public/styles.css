@@ -328,3 +328,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .footer-grid { grid-template-columns: 1.5fr repeat(2, 1fr); gap: 2rem; }
   .footer-location-block { grid-column: 1 / -1; }
 }
+
+/* Added for admin-managed dishes and offers */
+.dish-card img { display: block; width: 100%; height: 190px; object-fit: cover; border-radius: .75rem .75rem 0 0; }
+.dish-card h3 { font-size: 1.05rem; font-weight: 800; }
+.dishes-block .section-heading { margin-bottom: 1.25rem; }
+.footer-socials a { color: #e9dfcf; text-decoration: none; font-size: .78rem; line-height: 2; }
+.footer-socials a:hover { color: #f6e6bd; }
